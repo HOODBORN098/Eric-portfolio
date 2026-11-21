@@ -203,7 +203,7 @@
         margin-left: 0; } }
     .top-banner__inner .top-banner__text p {
       margin-bottom: 42px;
-      color: #777; }
+      color: #fff; }
       @media (max-width: 768px) {
         .top-banner__inner .top-banner__text p {
           margin-bottom: 25px;
@@ -425,6 +425,7 @@
       width: 250px; } }
 
 .about-me__text {
+  align-self: center;
   width: 44%;
   margin-right: 80px;
   text-align: center; }
